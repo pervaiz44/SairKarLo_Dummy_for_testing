@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SairKarLo — Discover More. Travel Smarter.</title>
+<meta name="description" content="SairKarLo is a smart travel planning platform for Northern Pakistan: Hunza, Skardu and Naran/Kaghan destinations, hotels, rent a car, budget planner and packing checklist.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home"><img src="logo.svg" alt="SairKarLo logo"></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#hotels">Hotels</a>
+    <a href="#cars">Rent a Car</a>
+    <a href="#budget">Budget Planner</a>
+    <a href="#checklist">Checklist</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Discover More. Travel Smarter.</h1>
+  <p>Plan your trip to Northern Pakistan in one place — destinations, hotels,
+     rent a car, a smart budget planner and a packing checklist.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="#destinations">Explore Destinations</a>
+    <a class="btn btn-outline" href="#budget">Plan My Budget</a>
+  </div>
+</section>
+
+<section id="destinations" class="section">
+  <h2>Destinations</h2>
+  <p class="section-sub">Three legendary regions of Northern Pakistan.</p>
+  <div class="cards">
+    <article class="card dest hunza">
+      <div class="card-banner"><h3>Hunza</h3><span>Gilgit-Baltistan</span></div>
+      <div class="card-body">
+        <p>A legendary valley of apricot orchards, ancient forts and snow peaks,
+           watched over by Rakaposhi and Lady Finger.</p>
+        <p><strong>Best time:</strong> April to October — blossom in April, golden autumn in October.</p>
+        <p><strong>Top places:</strong> Baltit Fort, Altit Fort, Eagle's Nest, Attabad Lake,
+           Passu Cones, Hussaini Suspension Bridge, Khunjerab Pass.</p>
+        <p><strong>Estimated costs:</strong> Hotel PKR 6,000–25,000/night · Food PKR 2,500/person/day ·
+           Local jeep PKR 12,000–18,000/day.</p>
+      </div>
+    </article>
+    <article class="card dest skardu">
+      <div class="card-banner"><h3>Skardu</h3><span>Gilgit-Baltistan</span></div>
+      <div class="card-body">
+        <p>Gateway to K2 and the great Karakoram — cold deserts, turquoise lakes
+           and the Indus river.</p>
+        <p><strong>Best time:</strong> May to September, when roads and flights are most reliable.</p>
+        <p><strong>Top places:</strong> Shangrila Resort, Upper Kachura Lake, Katpana Cold Desert,
+           Shigar Fort, Manthokha Waterfall, Deosai Plains.</p>
+        <p><strong>Estimated costs:</strong> Hotel PKR 5,000–22,000/night · Food PKR 2,500/person/day ·
+           4x4 hire PKR 14,000–20,000/day.</p>
+      </div>
+    </article>
+    <article class="card dest naran">
+      <div class="card-banner"><h3>Naran / Kaghan</h3><span>Khyber Pakhtunkhwa</span></div>
+      <div class="card-body">
+        <p>Green meadows, pine forests and the Kunhar river — a favourite summer
+           escape, a day's drive from Islamabad.</p>
+        <p><strong>Best time:</strong> June to September; snow closes roads in winter.</p>
+        <p><strong>Top places:</strong> Lake Saif-ul-Malook, Lulusar Lake, Babusar Top,
+           Shogran and Siri Paye meadows, Kunhar river rafting.</p>
+        <p><strong>Estimated costs:</strong> Hotel PKR 4,500–18,000/night · Food PKR 2,200/person/day ·
+           Jeep to Saif-ul-Malook PKR 6,000–9,000 return.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="hotels" class="section alt">
+  <h2>Hotels &amp; Guesthouses</h2>
+  <p class="section-sub">Sample listings — prices are estimates for planning, not live booking rates.</p>
+  <div class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="Hunza">Hunza</button>
+    <button class="filter" data-filter="Skardu">Skardu</button>
+    <button class="filter" data-filter="Naran / Kaghan">Naran / Kaghan</button>
+  </div>
+  <div class="cards" id="hotelCards"></div>
+</section>
+
+<section id="cars" class="section">
+  <h2>Rent a Car</h2>
+  <p class="section-sub">All vehicles come with a driver included. Prices are sample estimates per day.</p>
+  <div class="cards" id="carCards"></div>
+</section>
+
+<section id="budget" class="section alt">
+  <h2>Budget Planner</h2>
+  <p class="section-sub">Estimate your total trip cost in PKR.</p>
+  <div class="budget-grid">
+    <form id="budgetForm" class="budget-form">
+      <label>Destination
+        <select id="bDest">
+          <option value="Hunza">Hunza</option>
+          <option value="Skardu">Skardu</option>
+          <option value="Naran / Kaghan">Naran / Kaghan</option>
+        </select>
+      </label>
+      <label>Days
+        <input type="number" id="bDays" min="1" max="30" value="4">
+      </label>
+      <label>Travellers
+        <input type="number" id="bPeople" min="1" max="50" value="2">
+      </label>
+      <label>Hotel tier
+        <select id="bTier">
+          <option value="6500">Budget — PKR 6,500/night</option>
+          <option value="12000" selected>Standard — PKR 12,000/night</option>
+          <option value="22000">Premium — PKR 22,000/night</option>
+        </select>
+      </label>
+      <label>Transport
+        <select id="bCar">
+          <option value="0">No car (public transport)</option>
+          <option value="4500">Suzuki Mehran / Alto — PKR 4,500/day</option>
+          <option value="8500" selected>Toyota Corolla — PKR 8,500/day</option>
+          <option value="11000">Jeep — PKR 11,000/day</option>
+          <option value="16000">Toyota Hiace Grand Cabin — PKR 16,000/day</option>
+          <option value="20000">Toyota Prado 4x4 — PKR 20,000/day</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary">Calculate Budget</button>
+    </form>
+    <div class="budget-result" id="budgetResult">
+      <p>Fill in your trip details and press <strong>Calculate Budget</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="checklist" class="section">
+  <h2>Packing Checklist</h2>
+  <p class="section-sub">Tick items as you pack. Your progress is saved in this browser.</p>
+  <ul class="checklist" id="checklistItems"></ul>
+  <button class="btn btn-outline dark" id="resetChecklist">Reset Checklist</button>
+</section>
+
+<footer class="site-footer">
+  <img src="logo.svg" alt="SairKarLo logo">
+  <p><strong>SairKarLo</strong> — Discover More. Travel Smarter.</p>
+  <p>Smart travel planning for Hunza, Skardu and Naran/Kaghan.
+     Prices shown are sample estimates. Online booking coming soon.</p>
+  <p>Built by Muhammad Pervaiz · BS Software Engineering, Hazara University</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
