@@ -1,0 +1,21 @@
+name: sairkarlo
+description: >-
+  SairKarLo — Discover More. Travel Smarter. A smart travel planning app for
+  Northern Pakistan: Hunza, Skardu and Naran/Kaghan destinations, hotels,
+  rent a car, budget planner and packing checklist.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

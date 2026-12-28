@@ -1,0 +1,6 @@
+# Basic analyzer settings. No external lint package is required, so the
+# project runs anywhere with only the Flutter SDK installed.
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
