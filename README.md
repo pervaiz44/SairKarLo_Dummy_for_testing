@@ -3,13 +3,14 @@
 **Discover More. Travel Smarter.**
 
 SairKarLo is a Pakistan-based smart travel planning and local tourism
-marketplace. It brings destination discovery, hotels and guesthouses, car
-rentals, budget planning and packing checklists together in one place, so
-travellers can plan a complete trip to Northern Pakistan without jumping
+marketplace app. It brings destination discovery, hotels and guesthouses,
+car rentals, budget planning and packing checklists together in one place,
+so travellers can plan a complete trip to Northern Pakistan without jumping
 between dozens of websites and phone calls.
 
-> **Status:** In development / testing. Prices shown in the app and website
-> are sample estimates for planning purposes, not live booking rates.
+> **Status:** In development / testing. Prices shown in the app are sample
+> estimates for planning purposes, not live booking rates. Online booking
+> is coming soon.
 
 ## Destinations
 
@@ -33,41 +34,37 @@ More destinations (starting with Swat) are planned.
   produce an itemised estimate in PKR
 - Packing checklist for mountain travel
 
-## Repository structure
+## The app
 
-| Folder | What it contains |
-| --- | --- |
-| [`app/`](app/) | Android app source code (native Java, offline, sample data) |
-| [`website/`](website/) | Static website version (HTML, CSS, JavaScript) |
-| [`logo.svg`](logo.svg) | SairKarLo logo (SVG) |
+The Flutter app lives in [`flutter_app/`](flutter_app/). It is built with
+Flutter and Material 3, with an emerald/teal and amber brand theme and five
+sections: Home, Hotels, Cars, Budget and Checklist. See
+[`flutter_app/README.md`](flutter_app/README.md) for the full feature list
+and project structure.
 
-## Android app
+### How to run
 
-The app in [`app/`](app/) is a native Java Android application
-(package `com.sairkarlo.app`, minSdk 24 / Android 7.0, targetSdk 34) with no
-external dependencies. It works fully offline with sample data and includes
-Home, Hotels, Cars, Budget and Checklist sections. See
-[`app/README.md`](app/README.md) for build instructions.
+```bash
+cd flutter_app
+flutter pub get
+flutter run
+```
 
-## Website
-
-The website in [`website/`](website/) is a clean static site
-(`index.html`, `style.css`, `script.js`) with the same destinations, hotel
-and car listings, a working budget calculator and a packing checklist.
-Open `website/index.html` in a browser, or serve the folder with any static
-host (for example GitHub Pages).
+If the platform folders (`android/`, `ios/`) are missing, generate them
+once with `flutter create --project-name sairkarlo --org com.sairkarlo .`
+inside `flutter_app/`, then run the commands above.
 
 ## Tech
 
-- Android: Java (single Activity, programmatic UI), Android SDK build-tools
-- Website: HTML5, CSS3, vanilla JavaScript
-- Branding: navy `#0A2A5E`, emerald `#0E9F6E`, orange accent
+- Flutter (Dart), Material 3
+- No external packages — only the Flutter SDK
+- Branding: emerald/teal with amber accent
 
 ## Roadmap
 
 - Real hotel and transport partner listings with WhatsApp booking inquiries
 - Weather updates and personalised itineraries
-- Flutter version of the mobile app
+- More destinations, starting with Swat
 - Play Store release
 
 ## Author
